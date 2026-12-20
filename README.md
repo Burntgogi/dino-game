@@ -62,4 +62,4 @@ npm test
 
 ## 📝 라이선스
 
-This project is licensed under the MIT License.
+This project is licensed under [MITNC-1.0](LICENSE).
